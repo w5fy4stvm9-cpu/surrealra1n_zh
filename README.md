@@ -22,7 +22,7 @@ iPhoneXR测试通过，可以降级iOS14、15
 
 下载此项目 :
 ```
-git clone -b development https://github.com/w5fy4stvm9-cpu/surrealra1n_zh && cd surrealra1n_zh
+git clone -b surrealra1n_zh-cn https://github.com/w5fy4stvm9-cpu/surrealra1n_zh && cd surrealra1n_zh
 ```
 运行 ```./surrealra1n.sh```
 
